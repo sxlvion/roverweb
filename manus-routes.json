@@ -1,0 +1,292 @@
+{
+  "routes": [
+    {
+      "path": "/DAWN%20%E2%80%93%20FISAT%20Rover%20Team.html",
+      "title": "DAWN – FISAT Rover Team"
+    },
+    {
+      "path": "/index.html",
+      "title": "DAWN – FISAT Rover Team"
+    },
+    {
+      "path": "/",
+      "title": "DAWN – FISAT Rover Team"
+    },
+    {
+      "path": "/irc.html",
+      "title": "IRC 2026 Mission Logs | DAWN – FISAT Rover Team"
+    },
+    {
+      "path": "/pages/events/FlashpO%281%29nt/index.html",
+      "title": "FlashpO(1)nt"
+    },
+    {
+      "path": "/pages/events/FlashpO%281%29nt/",
+      "title": "FlashpO(1)nt"
+    },
+    {
+      "path": "/pages/events/assemble-the-bots/index.html",
+      "title": "Assemble the Bots"
+    },
+    {
+      "path": "/pages/events/assemble-the-bots/",
+      "title": "Assemble the Bots"
+    },
+    {
+      "path": "/pages/events/bgmi-championship/index.html",
+      "title": "BGMI Championship"
+    },
+    {
+      "path": "/pages/events/bgmi-championship/",
+      "title": "BGMI Championship"
+    },
+    {
+      "path": "/pages/events/bizquiz/index.html",
+      "title": "BizQuiz"
+    },
+    {
+      "path": "/pages/events/bizquiz/",
+      "title": "BizQuiz"
+    },
+    {
+      "path": "/pages/events/chess-tournament/index.html",
+      "title": "Chess Tournament"
+    },
+    {
+      "path": "/pages/events/chess-tournament/",
+      "title": "Chess Tournament"
+    },
+    {
+      "path": "/pages/events/circuit-hunt/index.html",
+      "title": "Circuit Hunt"
+    },
+    {
+      "path": "/pages/events/circuit-hunt/",
+      "title": "Circuit Hunt"
+    },
+    {
+      "path": "/pages/events/circuitmania/index.html",
+      "title": "Circuitmania"
+    },
+    {
+      "path": "/pages/events/circuitmania/",
+      "title": "Circuitmania"
+    },
+    {
+      "path": "/pages/events/d2-design-and-debug/index.html",
+      "title": "D² - Design and Debug"
+    },
+    {
+      "path": "/pages/events/d2-design-and-debug/",
+      "title": "D² - Design and Debug"
+    },
+    {
+      "path": "/pages/events/face-off/index.html",
+      "title": "Face-OFF"
+    },
+    {
+      "path": "/pages/events/face-off/",
+      "title": "Face-OFF"
+    },
+    {
+      "path": "/pages/events/inter-departmental-challenge/index.html",
+      "title": "Inter Departmental Challenge"
+    },
+    {
+      "path": "/pages/events/inter-departmental-challenge/",
+      "title": "Inter Departmental Challenge"
+    },
+    {
+      "path": "/pages/events/iot-based-home-automation/index.html",
+      "title": "IoT Based Home Automation"
+    },
+    {
+      "path": "/pages/events/iot-based-home-automation/",
+      "title": "IoT Based Home Automation"
+    },
+    {
+      "path": "/pages/events/mini-auction/index.html",
+      "title": "Mini Auction"
+    },
+    {
+      "path": "/pages/events/mini-auction/",
+      "title": "Mini Auction"
+    },
+    {
+      "path": "/pages/events/minihack/index.html",
+      "title": "Surveillance Robocat | FISAT Robotics Factory"
+    },
+    {
+      "path": "/pages/events/minihack/",
+      "title": "Surveillance Robocat | FISAT Robotics Factory"
+    },
+    {
+      "path": "/pages/events/snakes-and-ladders-ideathon/index.html",
+      "title": "Snakes and Ladders (Ideathon)"
+    },
+    {
+      "path": "/pages/events/snakes-and-ladders-ideathon/",
+      "title": "Snakes and Ladders (Ideathon)"
+    },
+    {
+      "path": "/pages/events/space-voyage/index.html",
+      "title": "Space Voyage"
+    },
+    {
+      "path": "/pages/events/space-voyage/",
+      "title": "Space Voyage"
+    },
+    {
+      "path": "/pages/events/stockx/index.html",
+      "title": "StockX"
+    },
+    {
+      "path": "/pages/events/stockx/",
+      "title": "StockX"
+    },
+    {
+      "path": "/pages/events/taekeshis-castle-of-code/index.html",
+      "title": "Taekeshi's Castle Of Code"
+    },
+    {
+      "path": "/pages/events/taekeshis-castle-of-code/",
+      "title": "Taekeshi's Castle Of Code"
+    },
+    {
+      "path": "/pages/events/tech-charades/index.html",
+      "title": "Tech Charades"
+    },
+    {
+      "path": "/pages/events/tech-charades/",
+      "title": "Tech Charades"
+    },
+    {
+      "path": "/pages/events/tech-connect/index.html",
+      "title": "Tech Connect"
+    },
+    {
+      "path": "/pages/events/tech-connect/",
+      "title": "Tech Connect"
+    },
+    {
+      "path": "/pages/events/tech-triathlon/index.html",
+      "title": "Tech Triathlon"
+    },
+    {
+      "path": "/pages/events/tech-triathlon/",
+      "title": "Tech Triathlon"
+    },
+    {
+      "path": "/pages/events/technical-treasure-hunt/index.html",
+      "title": "Technical Treasure Hunt"
+    },
+    {
+      "path": "/pages/events/technical-treasure-hunt/",
+      "title": "Technical Treasure Hunt"
+    },
+    {
+      "path": "/pages/events/technology-trends/index.html",
+      "title": "Brain Controlled Assistive System | FISAT Robotics Factory"
+    },
+    {
+      "path": "/pages/events/technology-trends/",
+      "title": "Brain Controlled Assistive System | FISAT Robotics Factory"
+    },
+    {
+      "path": "/pages/events/template/index.html",
+      "title": "##Event Name##"
+    },
+    {
+      "path": "/pages/events/template/",
+      "title": "##Event Name##"
+    },
+    {
+      "path": "/pages/events/tinkercad-tournament/index.html",
+      "title": "Tinkercad Tournament"
+    },
+    {
+      "path": "/pages/events/tinkercad-tournament/",
+      "title": "Tinkercad Tournament"
+    },
+    {
+      "path": "/pages/events/ui-ux-design/index.html",
+      "title": "UI/UX Design"
+    },
+    {
+      "path": "/pages/events/ui-ux-design/",
+      "title": "UI/UX Design"
+    },
+    {
+      "path": "/pages/events/valorant-championship/index.html",
+      "title": "Valorant Championship"
+    },
+    {
+      "path": "/pages/events/valorant-championship/",
+      "title": "Valorant Championship"
+    },
+    {
+      "path": "/pages/events/virtual-reality/index.html",
+      "title": "Virtual Reality"
+    },
+    {
+      "path": "/pages/events/virtual-reality/",
+      "title": "Virtual Reality"
+    },
+    {
+      "path": "/pages/events/whisper-challenge/index.html",
+      "title": "Whisper Challenge"
+    },
+    {
+      "path": "/pages/events/whisper-challenge/",
+      "title": "Whisper Challenge"
+    },
+    {
+      "path": "/pages/events/workshop-on-ic-engines/index.html",
+      "title": "Workshop on IC Engines"
+    },
+    {
+      "path": "/pages/events/workshop-on-ic-engines/",
+      "title": "Workshop on IC Engines"
+    },
+    {
+      "path": "/pages/launch/index.html",
+      "title": "Mission Launch | DAWN – FISAT Rover Team"
+    },
+    {
+      "path": "/pages/launch/",
+      "title": "Mission Launch | DAWN – FISAT Rover Team"
+    },
+    {
+      "path": "/pages/registration/group/index.html",
+      "title": "Register"
+    },
+    {
+      "path": "/pages/registration/group/",
+      "title": "Register"
+    },
+    {
+      "path": "/pages/registration/group/team.html",
+      "title": "Group Registration Unavailable"
+    },
+    {
+      "path": "/pages/registration/individual/index.html",
+      "title": "Register"
+    },
+    {
+      "path": "/pages/registration/individual/",
+      "title": "Register"
+    },
+    {
+      "path": "/pages/registration/registered/index.html",
+      "title": "Registration Unavailable"
+    },
+    {
+      "path": "/pages/registration/registered/",
+      "title": "Registration Unavailable"
+    },
+    {
+      "path": "/team.html",
+      "title": "Meet The Team | DAWN – FISAT Rover Team"
+    }
+  ]
+}

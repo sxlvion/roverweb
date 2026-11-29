@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Meet The Team | DAWN – FISAT Rover Team</title>
+  <meta name="description" content="Meet the multidisciplinary student engineers, faculty advisors, mentors, and leadership of the FISAT Rover Team developing DAWN.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Favicons -->
+  <link rel="apple-touch-icon" sizes="180x180" href="./images/logo.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/logo.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./images/favicon-16x16.png">
+  <link rel="manifest" href="./site.webmanifest">
+
+  <!-- Google Fonts & Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Scroll Reading Progress Bar -->
+  <div id="prog" aria-hidden="true"></div>
+
+  <!-- Header & Navigation -->
+  <nav id="nav">
+    <a href="index.html" class="brand" aria-label="FISAT Rover Home">ROVER</a>
+
+    <ul>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#teams">Subsystems</a></li>
+      <li><a href="irc.html">IRC 2026</a></li>
+      <li><a href="team.html" class="active">Team</a></li>
+      <li><a href="#leadership">Leadership</a></li>
+      <li><a href="#student-mentors">Student Mentors</a></li>
+      <li><a href="#members">Members</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a class="btn btn-sm" href="index.html">Home</a>
+      <button class="mobile-toggle" aria-label="Toggle Navigation Menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- Hero Banner -->
+  <section id="top" class="band" style="min-height: 70vh; padding-bottom: 64px">
+    <canvas id="stars" aria-hidden="true"></canvas>
+
+    <svg class="ground" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 120 C200 70 330 140 560 100 S900 40 1120 90 1340 70 1440 100 V200 H0Z" fill="#1c0d07"/>
+      <path d="M0 160 C240 120 420 180 700 140 S1100 110 1440 150 V200 H0Z" fill="#000000"/>
+    </svg>
+
+    <span class="sub">The Minds Behind DAWN</span>
+    <h1 id="h1" class="split-rise">Our Team</h1>
+    <p style="font-size: 20px; color: var(--mute); max-width: 60ch">
+      Many hands, one vision. A dedicated cohort of student engineers, researchers, faculty mentors, and institutional leadership pushing the frontier of planetary robotics.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#members">Explore Members</a>
+      <a class="btn" href="#patrons">Leadership &amp; Mentors</a>
+    </div>
+  </section>
+
+  <!-- Patrons Section -->
+  <section id="patrons" class="rule">
+    <span class="sub" style="color: var(--dust)">Visionary Leadership</span>
+    <h2>Our Patrons</h2>
+    <p style="margin-top: 16px">Guiding and inspiring our mission to excel on the global space engineering stage.</p>
+
+    <div class="grid g3" style="margin-top: 36px">
+      <!-- Patron 1 -->
+      <div class="team-member-card" data-category="patron leadership">
+        <div class="team-member-img-wrap">
+          <img src="images/team/shimithext.png" alt="Mr. Shimith P R" loading="lazy">
+        </div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Mr. Shimith P R</h3>
+            <p class="team-member-role">Chairman, FISAT</p>
+          </div>
+          <span class="team-member-tag">Patron</span>
+        </div>
+      </div>
+
+      <!-- Patron 2 -->
+      <div class="team-member-card" data-category="patron leadership">
+        <div class="team-member-img-wrap">
+          <img src="images/team/jacob.jpeg" alt="Dr. Jacob Thomas V" loading="lazy">
+        </div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Dr. Jacob Thomas V</h3>
+            <p class="team-member-role">Principal, FISAT</p>
+          </div>
+          <span class="team-member-tag">Patron</span>
+        </div>
+      </div>
+
+      <!-- Patron 3 -->
+      <div class="team-member-card" data-category="patron leadership">
+        <div class="team-member-img-wrap">
+          <img src="images/team/anil.jpeg" alt="Mr. Anil Johny" loading="lazy">
+        </div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Anil Johny</h3>
+            <p class="team-member-role">HOD – EIE Department</p>
+          </div>
+          <span class="team-member-tag">Patron</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mentors Section -->
+  <section id="mentors" class="rule">
+    <span class="sub" style="color: var(--dust)">Technical Guidance</span>
+    <h2>Our Mentors</h2>
+    <p style="margin-top: 16px">Providing technical expertise, aerospace insights, and continuous architectural reviews.</p>
+
+    <div class="grid g4" style="margin-top: 36px">
+      <!-- Mentor 1 -->
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap">
+          <img src="images/team/harichand.jpeg" alt="Harichand Adithya" loading="lazy">
+        </div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Harichand Adithya</h3>
+            <p class="team-member-role">Technical Mentor</p>
+          </div>
+          <span class="team-member-tag">Mentor</span>
+        </div>
+      </div>
+
+      <!-- Mentor 2 -->
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap">
+          <img src="images/team/neal.jpeg" alt="Neal Titto" loading="lazy">
+        </div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Neal Titto</h3>
+            <p class="team-member-role">Technical Mentor</p>
+          </div>
+          <span class="team-member-tag">Mentor</span>
+        </div>
+      </div>
+
+      <!-- Mentor 3 -->
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap">
+          <img src="images/team/alenlong.png" alt="Alen Joseph" loading="lazy">
+        </div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Alen Joseph</h3>
+            <p class="team-member-role">Technical Mentor</p>
+          </div>
+          <span class="team-member-tag">Mentor</span>
+        </div>
+      </div>
+
+      <!-- Mentor 4 -->
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap">
+          <img src="images/team/sreevidhya.jpeg" alt="Dr. Sreevidya P" loading="lazy">
+        </div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Dr. Sreevidya P</h3>
+            <p class="team-member-role">Faculty Mentor, EIE Dept</p>
+          </div>
+          <span class="team-member-tag">Faculty Mentor</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Student Mentors Section -->
+  <section id="student-mentors" class="rule">
+    <span class="sub" style="color: var(--dust)">Student Mentors</span>
+    <h2>Student Mentors</h2>
+    <p style="margin-top: 16px">Supporting the team with technical guidance and experience.</p>
+
+    <div class="grid g4" style="margin-top: 36px">
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/Adhithyan.jpg" alt="Adhithyan VA" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Adhithyan VA</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/Dulfukkar%20Ali.jpg" alt="Dulfukkar Ali P B" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Dulfukkar Ali P B</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/Hareesh%20S%20Nair.jpg" alt="Hareesh S Nair" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Hareesh S Nair</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/Aaron.jpeg" alt="Aaron Varghese Jacoby" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Aaron Varghese Jacoby</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/Hazim_Karatjpg.jpg" alt="Hazim Karat" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Hazim Karat</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <!-- Student Mentor 6 -->
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/ajwad-ibn-nowshad.jpg" alt="Ajwad Ibn Nowshad" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Ajwad Ibn Nowshad</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <!-- Student Mentor 7 -->
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/anirudh-madhu.jpg" alt="Anerudh Madhu" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Anerudh Madhu</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/Fahad.jpg" alt="Fahad Yazin" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Fahad Yazin</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/Nibha%20Prasad.jpeg" alt="Nibha Prasad" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Nibha Prasad</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/Vinay%20krishna%20Pv.jpg" alt="Vinay Krishna P V" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Vinay Krishna P V</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/AneenaManoharVV.jpg" alt="Aneena Manohar V V" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Aneena Manohar V V</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/Devika%20Rajeev.jpg" alt="Devika Rajeev" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Devika Rajeev</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/Parvathy%20Shibu.jpg" alt="Parvathy Shibu" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Parvathy Shibu</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/Gopika%20Manoj.jpg" alt="Gopika M" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Gopika M</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/Leo%20Denny.jpg" alt="Leo Denny" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Leo Denny</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/SANIYA%20THANKACHAN.jpeg" alt="Saniya Thankachan" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Saniya Thankachan</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/Fathima%20Nishida.png" alt="Fathima Nishida" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Fathima Nishida</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/Govind%20Gopan.jpg" alt="Govind Gopan" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Govind Gopan</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/Anjaly%20Krishna.jpg" alt="Anjaly Krishna" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Anjaly Krishna</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/Niranjan%20JN.jpg" alt="Niranjan Jagadeesan Nair" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Niranjan Jagadeesan Nair</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/Heera%20Henry.jpg" alt="Heera Henry" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Heera Henry</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/Karthik.jpg" alt="Karthik M D" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Karthik M D</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/Emil.JPG" alt="Emil K Manoj" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Emil K Manoj</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/Anurag%20E.jpg" alt="Anurag E" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Anurag E</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mentor">
+        <div class="team-member-img-wrap"><img src="images/team/Aysha%20Nourene.jpeg" alt="Aysha Nourene" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Aysha Nourene</h3>
+            <p class="team-member-role">Student Mentor</p>
+          </div>
+          <span class="team-member-tag">Student Mentor</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Leadership Section -->
+  <section id="leadership" class="rule">
+    <span class="sub" style="color: var(--dust)">Team Leadership</span>
+    <h2>Team Leads</h2>
+    <p style="margin-top: 16px">Team leads are listed first in the <a href="#members">All Members roster</a>.</p>
+
+
+  </section>
+
+  <!-- Team Members Section -->
+  <section id="members" class="rule">
+    <span class="sub" style="color: var(--dust)">Engineering Units</span>
+    <h2>Student Engineers &amp; Subsystems</h2>
+    <p style="margin-top: 16px">Filter by division to explore our interdisciplinary talent across robotics, electronics, and design.</p>
+
+    <!-- Filter Buttons -->
+    <div class="team-filter-bar">
+      <button class="team-filter-btn active" data-filter="all">All Members</button>
+      <button class="team-filter-btn" data-filter="science">Science</button>
+      <button class="team-filter-btn" data-filter="ai">AI &amp; Autonomy</button>
+      <button class="team-filter-btn" data-filter="control">Controls</button>
+      <button class="team-filter-btn" data-filter="electrical">Electrical</button>
+      <button class="team-filter-btn" data-filter="mechanical">Mechanical &amp; Design</button>
+      <button class="team-filter-btn" data-filter="media">Media &amp; Management</button>
+      <button class="team-filter-btn" data-filter="inventory">Inventory</button>
+    </div>
+
+    <!-- Members Grid -->
+    <div class="grid g4" style="margin-top: 24px">
+
+
+      <div class="team-member-card" data-category="lead media" data-lead-category="lead" data-filter-tag="Media &amp; Management">
+        <div class="team-member-img-wrap"><img src="images/team/nivin.jpg" alt="Nivin Prakash" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Nivin Prakash</h3>
+            <p class="team-member-role">Team Lead</p>
+          </div>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="lead inventory" data-lead-category="lead" data-filter-tag="Inventory">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/nimil-nazeer.png" alt="Nimil Nazeer" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Nimil Nazeer</h3>
+            <p class="team-member-role">Team Co-Lead</p>
+          </div>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="science" data-lead-category="science">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/ab-navanika.jpg" alt="AB Navanika" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">AB Navanika</h3>
+            <p class="team-member-role">Science Lead</p>
+          </div>
+          <div class="team-member-tags">
+            <span class="team-member-tag">Science</span>
+          </div>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="science inventory" data-lead-category="science">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/ann-maria-benny.jpg" alt="Ann Maria Benny" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Ann Maria Benny</h3>
+            <p class="team-member-role">Science Co-Lead</p>
+          </div>
+          <div class="team-member-tags">
+            <span class="team-member-tag">Science</span>
+            <span class="team-member-tag">Inventory</span>
+          </div>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="ai media" data-lead-category="ai">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/salvion-thomas.jpg" alt="Salvion Thomas" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Salvion Thomas</h3>
+            <p class="team-member-role">AI &amp; Autonomy Lead</p>
+          </div>
+          <div class="team-member-tags">
+            <span class="team-member-tag">AI &amp; Autonomy</span>
+            <span class="team-member-tag">Media &amp; Management</span>
+          </div>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="ai inventory" data-lead-category="ai">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/parthip-aji.jpg" alt="Parthip Aji" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Parthip Aji</h3>
+            <p class="team-member-role">AI &amp; Autonomy Co-Lead</p>
+          </div>
+          <div class="team-member-tags">
+            <span class="team-member-tag">AI &amp; Autonomy</span>
+            <span class="team-member-tag">Inventory</span>
+          </div>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="control inventory" data-lead-category="control" data-role-inventory="Inventory Lead">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/farzeen-fathima-n.jpg" alt="Farzeen Fathima N" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Farzeen Fathima N</h3>
+            <p class="team-member-role">Controls Lead</p>
+          </div>
+          <div class="team-member-tags">
+            <span class="team-member-tag">Controls</span>
+            <span class="team-member-tag">Inventory</span>
+          </div>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="electrical" data-lead-category="electrical">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/darwin-jose.jpg" alt="Darwin Jose" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Darwin Jose</h3>
+            <p class="team-member-role">Electrical Lead</p>
+          </div>
+          <div class="team-member-tags">
+            <span class="team-member-tag">Electrical</span>
+          </div>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mechanical" data-lead-category="mechanical">
+        <div class="team-member-img-wrap"><img src="images/team/Devika%20RajeevVydehy.jpg" alt="Vydehy TM" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Vydehy TM</h3>
+            <p class="team-member-role">Mechanical &amp; Design Lead</p>
+          </div>
+          <div class="team-member-tags">
+            <span class="team-member-tag">Mechanical &amp; Design</span>
+          </div>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mechanical inventory" data-lead-category="mechanical">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/karthik-pk.png" alt="Karthik PK" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Karthik PK</h3>
+            <p class="team-member-role">Mechanical &amp; Design Co-Lead</p>
+          </div>
+          <div class="team-member-tags">
+            <span class="team-member-tag">Mechanical &amp; Design</span>
+            <span class="team-member-tag">Inventory</span>
+          </div>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="media science" data-lead-category="media">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/agnes-joela-sam.webp" alt="Agnes Joela Sam" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Agnes Joela Sam</h3>
+            <p class="team-member-role">Media &amp; Management Lead</p>
+          </div>
+          <div class="team-member-tags">
+            <span class="team-member-tag">Media &amp; Management</span>
+            <span class="team-member-tag">Science</span>
+          </div>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="media control inventory" data-lead-category="media">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/mohamed-afnnan.jpg" alt="Mohamed Afnnan" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Mohamed Afnnan</h3>
+            <p class="team-member-role">Media &amp; Management Co-Lead</p>
+          </div>
+          <div class="team-member-tags">
+            <span class="team-member-tag">Media &amp; Management</span>
+            <span class="team-member-tag">Controls</span>
+            <span class="team-member-tag">Inventory</span>
+          </div>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="control">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/abhinav-s.jpeg" alt="Abhinav S" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Abhinav S</h3>
+            <p class="team-member-role">Controls Subsystem</p>
+          </div>
+          <span class="team-member-tag">Controls</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="electrical">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/ajith-biju.jpg" alt="Ajith Biju" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Ajith Biju</h3>
+            <p class="team-member-role">Electrical Subsystem</p>
+          </div>
+          <span class="team-member-tag">Electrical</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="control">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/alfin-shajan.jpg" alt="Alfin Shajan" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Alfin Shajan</h3>
+            <p class="team-member-role">Controls Subsystem</p>
+          </div>
+          <span class="team-member-tag">Controls</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="media">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/ameen.jpg" alt="Ameen" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Ameen</h3>
+            <p class="team-member-role">Media &amp; Management</p>
+          </div>
+          <span class="team-member-tag">Media &amp; Management</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="ai">
+        <div class="team-member-img-wrap" role="img" aria-label="Portrait not yet supplied"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Bhowmick Narayanan. K</h3>
+            <p class="team-member-role">AI &amp; Autonomy Subsystem</p>
+          </div>
+          <span class="team-member-tag">AI &amp; Autonomy</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="science">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/anjalin-ann-blesson.jpg" alt="Anjalin Ann Blesson" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Anjalin Ann Blesson</h3>
+            <p class="team-member-role">Science Subsystem</p>
+          </div>
+          <span class="team-member-tag">Science</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mechanical">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/ashkal-ahammed.jpg" alt="Ashkal Ahammed" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Ashkal Ahammed</h3>
+            <p class="team-member-role">Mechanical &amp; Design Subsystem</p>
+          </div>
+          <span class="team-member-tag">Mechanical &amp; Design</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mechanical">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/dipin-saji.png" alt="Dipin Saji" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Dipin Saji</h3>
+            <p class="team-member-role">Mechanical &amp; Design Subsystem</p>
+          </div>
+          <span class="team-member-tag">Mechanical &amp; Design</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="ai">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/es-sraddha.jpg" alt="ES Sraddha" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">ES Sraddha</h3>
+            <p class="team-member-role">AI &amp; Autonomy Subsystem</p>
+          </div>
+          <span class="team-member-tag">AI &amp; Autonomy</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="science">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/gouri-manoj.jpg" alt="Gouri Manoj" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Gouri Manoj</h3>
+            <p class="team-member-role">Science Subsystem</p>
+          </div>
+          <span class="team-member-tag">Science</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mechanical">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/goutham-c-nair.jpeg" alt="Goutham C Nair" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Goutham C Nair</h3>
+            <p class="team-member-role">Mechanical &amp; Design Subsystem</p>
+          </div>
+          <span class="team-member-tag">Mechanical &amp; Design</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mechanical">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/harirag-k.jpg" alt="Harirag K" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Harirag K</h3>
+            <p class="team-member-role">Mechanical &amp; Design Subsystem</p>
+          </div>
+          <span class="team-member-tag">Mechanical &amp; Design</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mechanical">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/harshal-salim.jpg" alt="Harshal Salim" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Harshal Salim</h3>
+            <p class="team-member-role">Mechanical &amp; Design Subsystem</p>
+          </div>
+          <span class="team-member-tag">Mechanical &amp; Design</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mechanical">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/janice-mariam.jpg" alt="Janice Mariam" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Janice Mariam</h3>
+            <p class="team-member-role">Mechanical &amp; Design Subsystem</p>
+          </div>
+          <span class="team-member-tag">Mechanical &amp; Design</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="ai">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/jishnu-rajesh.jpeg" alt="Jishnu Rajesh" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Jishnu Rajesh</h3>
+            <p class="team-member-role">AI &amp; Autonomy Subsystem</p>
+          </div>
+          <span class="team-member-tag">AI &amp; Autonomy</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="ai">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/krishneandhu-pk.jpg" alt="Krishneandhu PK" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Krishneandhu PK</h3>
+            <p class="team-member-role">AI &amp; Autonomy Subsystem</p>
+          </div>
+          <span class="team-member-tag">AI &amp; Autonomy</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mechanical">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/mohammad-ayman.jpeg" alt="Mohammad Ayman" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Mohammad Ayman</h3>
+            <p class="team-member-role">Mechanical &amp; Design Subsystem</p>
+          </div>
+          <span class="team-member-tag">Mechanical &amp; Design</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="ai">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/muhammed-hisham-tk.jpeg" alt="Muhammed Hisham TK" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Muhammed Hisham TK</h3>
+            <p class="team-member-role">AI &amp; Autonomy Subsystem</p>
+          </div>
+          <span class="team-member-tag">AI &amp; Autonomy</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="electrical">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/muhammed-razal.jpeg" alt="Muhammed Razal" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Muhammed Razal</h3>
+            <p class="team-member-role">Electrical Subsystem</p>
+          </div>
+          <span class="team-member-tag">Electrical</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="ai">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/nikhil-prakash.jpg" alt="Nikhil Prakash" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Nikhil Prakash</h3>
+            <p class="team-member-role">AI &amp; Autonomy Subsystem</p>
+          </div>
+          <span class="team-member-tag">AI &amp; Autonomy</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mechanical">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/niranjan-r.jpg" alt="Niranjan R" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Niranjan R</h3>
+            <p class="team-member-role">Mechanical &amp; Design Subsystem</p>
+          </div>
+          <span class="team-member-tag">Mechanical &amp; Design</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="ai">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/niveditha-kr.jpg" alt="Niveditha KR" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Niveditha KR</h3>
+            <p class="team-member-role">AI &amp; Autonomy Subsystem</p>
+          </div>
+          <span class="team-member-tag">AI &amp; Autonomy</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="control">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/parvathi-v.jpg" alt="Parvathi V" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Parvathi V</h3>
+            <p class="team-member-role">Controls Subsystem</p>
+          </div>
+          <span class="team-member-tag">Controls</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="science">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/shihan-sadique.jpg" alt="Shihan Sadique" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Shihan Sadique</h3>
+            <p class="team-member-role">Science Subsystem</p>
+          </div>
+          <span class="team-member-tag">Science</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="mechanical">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/shinto-s-pomson.jpg" alt="Shinto S Pomson" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Shinto S Pomson</h3>
+            <p class="team-member-role">Mechanical &amp; Design Subsystem</p>
+          </div>
+          <span class="team-member-tag">Mechanical &amp; Design</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="science">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/mohammad-faaz-kp.png" alt="Mohammad Faaz KP" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Mohammad Faaz KP</h3>
+            <p class="team-member-role">Science Subsystem</p>
+          </div>
+          <span class="team-member-tag">Science</span>
+        </div>
+      </div>
+      <div class="team-member-card" data-category="electrical">
+        <div class="team-member-img-wrap"><img src="images/team/roster-2026/adhithyan-g.jpg" alt="Adhithyan G" loading="lazy"></div>
+        <div class="team-member-info">
+          <div>
+            <h3 class="team-member-name">Adhithyan G</h3>
+            <p class="team-member-role">Electrical Subsystem</p>
+          </div>
+          <span class="team-member-tag">Electrical</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer & Contact -->
+  <footer id="contact">
+    <div>
+      <h3>Where to find us</h3>
+      <p>Federal Institute of Science and Technology (FISAT),<br>Hormis Nagar, Mookanoor.,<br>Ernakulam - 683 577, Kerala, India.</p>
+    </div>
+
+    <div>
+      <h3>Contact us</h3>
+      <p>
+        <a href="mailto:fisatroverteam@gmail.com">fisatroverteam@gmail.com</a><br>
+        <a href="https://www.instagram.com/fisatroverteam?igsh=MXcyYTNpZzNubWh0Mw==" target="_blank" rel="noopener">Instagram: @fisatroverteam</a>
+      </p>
+    </div>
+
+    <div>
+      <h3>Administration</h3>
+      <p>
+        <a href="index.html#contact">Back to Main Portal &rarr;</a>
+      </p>
+    </div>
+
+    <div class="copy">
+      <span>&copy; Copyright. Made and maintained by FISAT Rover Website Team.</span>
+      <a href="#top" class="btn btn-sm" style="padding: 6px 14px">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Core Script -->
+  <script src="js/dawn.js?v=20261129-roles7"></script>
+</body>
+</html>
